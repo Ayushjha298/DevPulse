@@ -1,0 +1,27 @@
+
+# Java / Spring Boot
+**/target/
+*.class
+
+# Node / React
+**/node_modules/
+**/dist/
+
+# Python
+**/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
